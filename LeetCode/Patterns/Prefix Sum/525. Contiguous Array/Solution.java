@@ -8,13 +8,17 @@ class Solution {
             int ones = 0;
             
             for (int j = i; j < n; j++) {
-                if (nums[j] == 0) {
+                if (nums[j] == 0) 
+                {
                     zeros++;
-                } else {
+                } 
+                else 
+                {
                     ones++;
                 }
                 
-                if (zeros == ones) {
+                if (zeros == ones) 
+                {
                     maxLen = Math.max(maxLen, j - i + 1);
                 }
             }
