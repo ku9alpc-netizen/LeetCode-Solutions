@@ -8,8 +8,8 @@
 Array, Two Pointers, Binary Search, Bit Manipulation, Pigeonhole Principle, Floyd's Cycle Finding Algorithm
 
 ### 🚀 Performance
-- **Runtime:** 38 ms
-- **Memory:** 78.6 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
